@@ -1,0 +1,53 @@
+@import 'tailwindcss';
+
+@source '../../storage/framework/views/*.php';
+@source '../views';
+@source '../js';
+
+@theme {
+    --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    --font-mono: ui-monospace, 'SF Mono', 'Cascadia Mono', Consolas, monospace;
+
+    --color-ink-950: #060f1d;
+    --color-ink-900: #0b1b33;
+    --color-ink-800: #12284a;
+    --color-ink-700: #1c3a66;
+
+    --color-brand-50: #ecfdf6;
+    --color-brand-100: #d1fae9;
+    --color-brand-200: #a5f2d4;
+    --color-brand-500: #12b886;
+    --color-brand-600: #0c9a70;
+    --color-brand-700: #0a7a5a;
+}
+
+@layer components {
+    .card { @apply rounded-2xl border border-slate-200 bg-white shadow-sm; }
+    .card-pad { @apply p-5 sm:p-6; }
+
+    .btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50; }
+    .btn-sm { @apply px-3 py-1.5 text-xs rounded-lg; }
+    .btn-primary { @apply bg-brand-600 text-white hover:bg-brand-700 focus-visible:ring-brand-500; }
+    .btn-dark { @apply bg-ink-900 text-white hover:bg-ink-800 focus-visible:ring-ink-700; }
+    .btn-secondary { @apply border border-slate-300 bg-white text-slate-700 hover:bg-slate-50 focus-visible:ring-slate-400; }
+    .btn-danger { @apply bg-rose-600 text-white hover:bg-rose-700 focus-visible:ring-rose-500; }
+    .btn-ghost-danger { @apply text-rose-600 hover:bg-rose-50; }
+
+    .label { @apply mb-1.5 block text-sm font-medium text-slate-700; }
+    .input { @apply block w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 shadow-xs placeholder:text-slate-400 focus:border-brand-500 focus:ring-2 focus:ring-brand-200 focus:outline-none; }
+    .input-error { @apply border-rose-400 focus:border-rose-500 focus:ring-rose-100; }
+    .hint { @apply mt-1.5 text-xs text-slate-500; }
+    .error { @apply mt-1.5 text-xs font-medium text-rose-600; }
+
+    .table-wrap { @apply overflow-x-auto; }
+    .table { @apply min-w-full divide-y divide-slate-200 text-sm; }
+    .table th { @apply bg-slate-50 px-4 py-3 text-left text-xs font-semibold tracking-wide text-slate-500 uppercase; }
+    .table td { @apply px-4 py-3 align-middle text-slate-700; }
+    .table tbody tr { @apply hover:bg-slate-50/70; }
+
+    .badge { @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-semibold; }
+
+    .nav-link { @apply flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-medium text-slate-300 transition hover:bg-white/5 hover:text-white; }
+    .nav-link.active { @apply bg-brand-600/15 text-white ring-1 ring-brand-500/30; }
+    .nav-link.active svg { @apply text-brand-200; }
+}

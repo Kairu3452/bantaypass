@@ -1,0 +1,1 @@
+<x-error-page code="403" title="Not allowed for your role" message="This page is for the property manager (admin) role. The attempt was blocked on the server. Ask a property manager if you need access." />

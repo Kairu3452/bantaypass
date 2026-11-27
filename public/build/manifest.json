@@ -1,0 +1,60 @@
+{
+  "_rolldown-runtime-C_36Fl_j.js": {
+    "file": "assets/rolldown-runtime-C_36Fl_j.js",
+    "name": "rolldown-runtime"
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-DfK_fRfU.css",
+    "name": "app",
+    "names": [
+      "app.css"
+    ],
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-Clds5-BB.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true,
+    "dynamicImports": [
+      "resources/js/pages/sale-create.js",
+      "resources/js/pages/qr-render.js",
+      "resources/js/pages/qr-scan.js",
+      "resources/js/pages/face.js"
+    ]
+  },
+  "resources/js/pages/face.js": {
+    "file": "assets/face-BLzwHQw4.js",
+    "name": "face",
+    "src": "resources/js/pages/face.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C_36Fl_j.js"
+    ]
+  },
+  "resources/js/pages/qr-render.js": {
+    "file": "assets/qr-render-RmZVdI0c.js",
+    "name": "qr-render",
+    "src": "resources/js/pages/qr-render.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C_36Fl_j.js"
+    ]
+  },
+  "resources/js/pages/qr-scan.js": {
+    "file": "assets/qr-scan-DfaSSRDh.js",
+    "name": "qr-scan",
+    "src": "resources/js/pages/qr-scan.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C_36Fl_j.js"
+    ]
+  },
+  "resources/js/pages/sale-create.js": {
+    "file": "assets/sale-create-Bkml4mgb.js",
+    "name": "sale-create",
+    "src": "resources/js/pages/sale-create.js",
+    "isDynamicEntry": true
+  }
+}
